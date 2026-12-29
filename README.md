@@ -20,11 +20,11 @@ I am particularly interested in the intersection of technology, business transfo
 
 A configurable delivery risk analytics framework designed to identify emerging project risks through work-item intelligence, historical performance, and configurable risk scoring.
 
-### Concord Operations
+### Maestrivo
 
 An infrastructure monitoring and operational intelligence platform providing centralized visibility into application services, databases, deployments, backups, and system health.
 
-### Concord Agent
+### Maestrivo Agent
 
 A Go-based monitoring agent designed to support portable infrastructure telemetry and extensible data collection across macOS and Linux environments.
 
