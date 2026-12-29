@@ -32,6 +32,10 @@ A Go-based monitoring agent designed to support portable infrastructure telemetr
 
 A photography planning and workflow management platform designed to integrate location intelligence, environmental conditions, itineraries, and creative project management.
 
+### Meridian Lighting Engine (https://github.com/christopher-rankin/meridian-lighting)
+
+A configuration-driven Linux lighting orchestration engine that transforms computer hardware into coordinated, cinematic lighting experiences. Built with Python, OpenRGB, JSON5, and systemd, the project combines software engineering, infrastructure automation, and creative design through programmable animation sequences, dynamic LED effects, and automated day/night lighting profiles.
+
 *These independent technology initiatives are currently under development.*
 
 ---
